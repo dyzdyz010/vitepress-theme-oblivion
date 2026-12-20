@@ -5,7 +5,7 @@
   "main": "index.js",
   "repository": "https://github.com/dyzdyz010/vitepress-theme-oblivion.git",
   "author": "Du Yizhuo <dyzdyz010@gmail.com>",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "devDependencies": {
     "@headlessui/vue": "^1.6.1",
